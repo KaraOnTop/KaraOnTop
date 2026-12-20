@@ -15,7 +15,7 @@
 </p>
 
 <!-- STATS:START -->
-<p align="center"><img alt="Merged PRs" src="https://img.shields.io/badge/merged_PRs-4-2ea44f?style=flat-square"> <img alt="In review" src="https://img.shields.io/badge/in_review-7-0969da?style=flat-square"> <img alt="Contributed to" src="https://img.shields.io/badge/contributed_to-6-8250df?style=flat-square"></p>
+<p align="center"><img alt="Merged PRs" src="https://img.shields.io/badge/merged_PRs-6-2ea44f?style=flat-square"> <img alt="In review" src="https://img.shields.io/badge/in_review-4-0969da?style=flat-square"> <img alt="Contributed to" src="https://img.shields.io/badge/contributed_to-6-8250df?style=flat-square"></p>
 <!-- STATS:END -->
 
 <!-- PROJECTS:START -->
@@ -25,6 +25,8 @@
 ### ✅ Recently merged
 
 <!-- MERGED:START -->
+- **[sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)** · [Remove Trakt (all usernames reported as claimed)](https://github.com/sherlock-project/sherlock/pull/3324) <sub>2026-12-20</sub>
+- **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** · [docs(runbook): store PROMPTING, not HOW-TO, as a QUERY_TYPE value](https://github.com/mvanhorn/last30days-skill/pull/1933) <sub>2026-12-19</sub>
 - **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** · [fix(watchlist): decode the research child's output as UTF-8](https://github.com/mvanhorn/last30days-skill/pull/1909) <sub>2026-12-18</sub>
 - **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** · [fix(i18n): upper-case popup labels in the UI language, not the system locale](https://github.com/koala73/worldmonitor/pull/12610) <sub>2026-12-17</sub>
 - **[orkunisitmak/nashi-app](https://github.com/orkunisitmak/nashi-app)** · [Windows: translate multi-file progress labels in Turkish](https://github.com/orkunisitmak/nashi-app/pull/929) <sub>2026-12-16</sub>
@@ -35,11 +37,9 @@
 
 <!-- OPEN:START -->
 - **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** · [fix(persistent-cache): clear every storage backend on delete](https://github.com/koala73/worldmonitor/pull/12692) <sub>2026-12-19</sub>
-- **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** · [docs(skill): exempt --quick runs from the person-topic handle checks](https://github.com/mvanhorn/last30days-skill/pull/1934) <sub>2026-12-19</sub>
-- **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** · [docs(runbook): store PROMPTING, not HOW-TO, as a QUERY_TYPE value](https://github.com/mvanhorn/last30days-skill/pull/1933) <sub>2026-12-19</sub>
 - **[OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer)** · [Slice STEP files from the command line](https://github.com/OrcaSlicer/OrcaSlicer/pull/18466) <sub>2026-12-17</sub>
-- **[sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)** · [Remove Trakt (all usernames reported as claimed)](https://github.com/sherlock-project/sherlock/pull/3324) <sub>2026-12-17</sub>
 - **[ranxianglei/billion-context](https://github.com/ranxianglei/billion-context)** · [fix(hermes-plugin): attach discovery wants the recorded MITM whitelist (#8748)](https://github.com/ranxianglei/billion-context/pull/8813) <sub>2026-12-17</sub>
+- **[orkunisitmak/nashi-app](https://github.com/orkunisitmak/nashi-app)** · [Windows: encode H.264 video on the GPU when available, falling back to libx264](https://github.com/orkunisitmak/nashi-app/pull/928) <sub>2026-12-10</sub>
 <!-- OPEN:END -->
 
 <sub>Projects and pull requests update themselves daily from GitHub.</sub>
