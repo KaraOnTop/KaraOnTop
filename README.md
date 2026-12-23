@@ -18,10 +18,6 @@
 <p align="center"><img alt="Merged PRs" src="https://img.shields.io/badge/merged_PRs-7-2ea44f?style=flat-square"> <img alt="In review" src="https://img.shields.io/badge/in_review-6-0969da?style=flat-square"> <img alt="Contributed to" src="https://img.shields.io/badge/contributed_to-8-8250df?style=flat-square"></p>
 <!-- STATS:END -->
 
-<p align="center">
-  <a href="https://opensourceads.github.io/developer-spotlight/u/?u=karaontop"><img alt="Developer Spotlight: Founding Developer" src="https://opensourceads.github.io/developer-spotlight/founding/karaontop.svg"></a>
-</p>
-
 <!-- PROJECTS:START -->
 
 <!-- PROJECTS:END -->
