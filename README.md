@@ -15,7 +15,7 @@
 </p>
 
 <!-- STATS:START -->
-<p align="center"><img alt="Merged PRs" src="https://img.shields.io/badge/merged_PRs-8-2ea44f?style=flat-square"> <img alt="In review" src="https://img.shields.io/badge/in_review-5-0969da?style=flat-square"> <img alt="Contributed to" src="https://img.shields.io/badge/contributed_to-8-8250df?style=flat-square"></p>
+<p align="center"><img alt="Merged PRs" src="https://img.shields.io/badge/merged_PRs-8-2ea44f?style=flat-square"> <img alt="In review" src="https://img.shields.io/badge/in_review-6-0969da?style=flat-square"> <img alt="Contributed to" src="https://img.shields.io/badge/contributed_to-8-8250df?style=flat-square"></p>
 <!-- STATS:END -->
 
 <!-- PROJECTS:START -->
@@ -36,8 +36,9 @@
 ### 🔍 In review
 
 <!-- OPEN:START -->
-- **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** · [fix(transcribe): move OpenAI off whisper-1 before its shutdown](https://github.com/mvanhorn/last30days-skill/pull/2023) <sub>2026-12-23</sub>
+- **[OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer)** · [Lift the nozzle off a finished object when the remaining ones are excluded](https://github.com/OrcaSlicer/OrcaSlicer/pull/18670) <sub>2026-12-25</sub>
 - **[orkunisitmak/nashi-app](https://github.com/orkunisitmak/nashi-app)** · [Windows: encode H.264 video on the GPU when available, falling back to libx264](https://github.com/orkunisitmak/nashi-app/pull/928) <sub>2026-12-10</sub>
+- **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** · [fix(transcribe): move OpenAI off whisper-1 before its shutdown](https://github.com/mvanhorn/last30days-skill/pull/2023) <sub>2026-12-23</sub>
 - **[OrcaSlicer/OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer)** · [Slice STEP files from the command line](https://github.com/OrcaSlicer/OrcaSlicer/pull/18466) <sub>2026-12-17</sub>
 - **[joeplenty/menyoo-dx12](https://github.com/joeplenty/menyoo-dx12)** · [Reset Config: switch off every setting the startup path loads (#191 follow-up)](https://github.com/joeplenty/menyoo-dx12/pull/236) <sub>2026-12-21</sub>
 - **[ranxianglei/billion-context](https://github.com/ranxianglei/billion-context)** · [fix(hermes-plugin): attach discovery wants the recorded MITM whitelist (#8748)](https://github.com/ranxianglei/billion-context/pull/8813) <sub>2026-12-17</sub>
